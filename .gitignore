@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# Allow only approved project files
+!.gitignore
+!README.md
+
+!/diagrams/
+!/diagrams/investigation-workflow.md
+
+!/investigation/
+!/investigation/methodology.md
+
+!/remediation/
+!/remediation/validation.md
